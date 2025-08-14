@@ -1,0 +1,53 @@
+.gallery-container{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.gallery-title{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #2c3e50;
+
+}.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.gallery-card{
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+}
+.image-wrapper{
+    flex: 1;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+.image-wrapper img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+}
+.gallery-info{
+    padding: 10px 15px;
+    text-align: left;
+    background-color: white;
+
+}
+.gallery-info h3{
+    color: #34495e;
+    margin: 0 0 5px;
+}
+.gallery-info p{
+    color: #7f8c8d;
+    margin: 0;
+    font-size: 0.9rem;
+}
